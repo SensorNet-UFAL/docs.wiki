@@ -1,2 +1,2 @@
-1. [What is SensorNet-UFAL]{}?
-2. [What Is Hystrix For?]{}?
+1. [What is SensorNet-UFAL]{#}?
+2. [What Is Hystrix For?]{#}?
