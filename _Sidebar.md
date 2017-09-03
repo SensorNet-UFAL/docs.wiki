@@ -12,3 +12,6 @@
 * [Configuração do simulador Castalia](https://sites.google.com/site/sensornetufal/how-to-s/Castalia.pdf?attredirects=0)
 * [Configuração do Arduino](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxzZW5zb3JuZXR1ZmFsfGd4OjZhOTNmNGU4NDFmYmVhMmQ)
 * [Configuração do módulo de avaliação de vídeo digital TMS320DM365](https://sites.google.com/site/sensornetufal/TutorialEVMDM365.pdf?attredirects=0)
+
+**Avançado**
+* [Publicar um artigo de um projeto]()
