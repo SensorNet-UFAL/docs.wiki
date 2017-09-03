@@ -1,13 +1,9 @@
 # <img src="https://github.com/SensorNet-UFAL/docs/blob/master/imagens/sensornet.png?raw=true" alt="logo" width="150" height="150">
-Essa wiki é um guia para os integrantes do grupo SensorNet-UFAL, servindo como base estrutural de como organizar os repositórios de pesquisa.
-1. [O que é o SensorNet-UFAL](#o-que-e-o-sensornet-ufal)?
-2. [What Problem Does SensorNet-UFAL Solve](#what-problem-does-sensornet-ufal-solve)?
+Essa wiki é um guia para os integrantes do grupo SensorNet-UFAL, servindo como base estrutural de como organizar os repositórios de pesquisa. Sítio web [https://sites.google.com/site/sensornetufal/home](https://sites.google.com/site/sensornetufal/home).
 
-# O que é o SensorNet-UFAL?
-
-SensorNet-UFAL aims to develop high-level research in wireless sensor networks, more specifically algorithms for processing and reducing data. The SensorNet-UFAL is headquartered in the Laboratory of Scientific Computation and Numerical Analysis (LaCCAN) located in the premises of the Center for Research in Computational Mathematics (CPMAT) of the Federal University of Alagoas (UFAL). It currently has the financing of FAPEAL (Universal) and CNPQ (Universal).
+###  O que é o SensorNet-UFAL?
+O SensorNet-UFAL tem por objetivo desenvolver pesquisa de alto nível em redes de sensores sem fio, mais especificamente algoritmos para processamento e redução de dados. O SensorNet-UFAL é sediado no Laboratório de Computação Científica e Análise Numérica (LaCCAN) que fica localizado nas dependências do Centro de Pesquisas em Matemática Computacional (CPMAT) da Universidade Federal de Alagoas (UFAL). Atualmente conta com o financiamento da FAPEAL (Universal) e do CNPQ (Universal).
 
 
-The group has the collaboration of several researchers, not only of LaCCAN, but also of other national and international institutions. As national collaborators we have the DCC-UFMG, INATEL and the UFOP mobile and parallel computing group. As international collaborators we have the optimization group of the University of Newcastle in Australia, the ubiquitous computing group of the Beira Interior University in Portugal and the time series analysis group of the University of Buenos Aires in Argentina.
+O grupo possui a colaboração de vários pesquisadores, não só do LaCCAN, como também de outras instituições nacionais e internacionais. Como colaboradores nacionais temos o DCC-UFMG, o INATEL e o grupo de Computação móvel e paralela da UFOP. Como colaboradores internacionais temos o grupo de otimização da University of Newcastle na Austrália, o grupo de computação ubíqua da Universidade Beira Interior em Portugal e o grupo de análise de séries temporais da Universidade de Buenos Aires na Argentina.
 
-# What Problem Does SensorNet-UFAL Solve?
