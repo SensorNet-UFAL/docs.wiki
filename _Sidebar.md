@@ -2,7 +2,7 @@
 * [Submeter Projeto](submeter-projeto)
 * [Lista dos projetos do grupo]()
 * [Abrir uma issue]()
-* [Importância de um Pull Request]()
+* [Importância de um Pull Request](importancia-de-um-pull-request)
 
 **Modelos de Documentos**
 * [Modelo TCC](https://github.com/raphapr/monografia-latex)
