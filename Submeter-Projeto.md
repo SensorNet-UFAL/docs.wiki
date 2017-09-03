@@ -4,7 +4,7 @@ Para você submeter um novo projeto você precisa primeiro criar um repositório
 
 Com essas informações o projeto será criado, você poderá popular com todas as outras informações, para cada artigo publicado você precisa criar uma pasta com o pseudónimo do _Journal_, conferência ou qualquer outro local em que o artigo foi publicado, ver [publicar artigo num projeto](publicar-artigo-num-projeto).
 
-Caso tenha dúvidas em alguma das etapas *[Abra uma issue](abrir-uma-issue)*
+Caso tenha dúvidas em alguma das etapas *[abra uma issue](abrir-uma-issue)*
 
 ### Título
 Pseudónimo que caracteriza o seu projeto, por exemplo **CNPq - CTEnerg (2013-2016)** é o pseudónimo do projeto com título oficial **Monitoramento Não-Intrusivo de Carga Elétrica e Identificação de Consumidores Individuais**.
