@@ -8,6 +8,4 @@ Com essas informações o projeto será criado, você poderá popular com todas 
 Pseudónimo que caracteriza o seu projeto, por exemplo **CNPq - CTEnerg (2013-2016)** é o pseudónimo do projeto com título oficial **Monitoramento Não-Intrusivo de Carga Elétrica e Identificação de Consumidores Individuais**.
 
 ### Descrição do Projeto
-Nome
-Coordenador
-Integrantes
+Precisa conter o título oficial do projeto, a descrição legal e os integrantes do projeto.
