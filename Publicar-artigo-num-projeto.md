@@ -1,0 +1,1 @@
+Instruções de como proceder para disseminar um artigo publicado de um projeto existente.
