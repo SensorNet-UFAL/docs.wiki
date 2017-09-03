@@ -1,4 +1,4 @@
-# ![logo](https://github.com/SensorNet-UFAL/docs/blob/master/imagens/sensornet.png?raw=true=20x20)
+# <img src="https://github.com/SensorNet-UFAL/docs/blob/master/imagens/sensornet.png?raw=true" alt="logo" width="150" height="150">
 Essa wiki é um guia para os integrantes do grupo SensorNet-UFAL, servindo como base estrutural de como organizar os repositórios de pesquisa.
 1. [What is SensorNet-UFAL](#what-is-sensornet-ufal)?
 2. [What Problem Does SensorNet-UFAL Solve](#what-problem-does-sensornet-ufal-solve)?
