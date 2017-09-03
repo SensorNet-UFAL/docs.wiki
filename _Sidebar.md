@@ -14,4 +14,4 @@
 * [Configuração do módulo de avaliação de vídeo digital TMS320DM365](https://sites.google.com/site/sensornetufal/TutorialEVMDM365.pdf?attredirects=0)
 
 **Avançado**
-* [Publicar um artigo de um projeto]()
+* [Publicar artigo num projeto](#publicar-artigo-num-projeto)
