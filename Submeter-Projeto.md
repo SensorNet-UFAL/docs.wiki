@@ -1,12 +1,13 @@
 Para você submeter um novo projeto você precisa primeiro criar um repositório que deve conter as seguintes informações.
 * [Título](#título)
-* Descrição do Projeto
-Nome
-Coordenador
-Integrantes
+* [Descrição do Projeto](#descrição-do-projeto)
 
 Com essas informações o projeto será criado, você poderá popular com todas as outras informações, para cada artigo publicado você precisa criar uma pasta com o pseudónimo do _Journal_, conferência ou qualquer outro local em que o artigo foi publicado, ver [publicar artigo num projeto]().
 
 ### Título
-Pseudónimo que caracteriza o seu projeto
-Título oficial do projeto de pesquisa
+Pseudónimo que caracteriza o seu projeto, por exemplo *CNPq - CTEnerg (2013-2016)* é o pseudónimo do projeto com título oficial *Monitoramento Não-Intrusivo de Carga Elétrica e Identificação de Consumidores Individuais*.
+
+### Descrição do Projeto
+Nome
+Coordenador
+Integrantes
