@@ -1,6 +1,8 @@
 # <img src="https://github.com/SensorNet-UFAL/docs/blob/master/imagens/sensornet.png?raw=true" alt="logo" width="150" height="150">
 Essa wiki é um guia para os integrantes do grupo SensorNet-UFAL, servindo como base estrutural de como organizar os repositórios de pesquisa. Sítio web [https://sites.google.com/site/sensornetufal/home](https://sites.google.com/site/sensornetufal/home).
 
+> O grupo SensorNet-UFAL considera de extrema importância a divulgação e disseminação de conhecimento de alta qualidade, por conseguinte, a divulgação do material de suporte às nossas pesquisas, como dados e algoritmos, para reprodução são de extrema importância.
+
 ###  O que é o SensorNet-UFAL?
 O SensorNet-UFAL tem por objetivo desenvolver pesquisa de alto nível em redes de sensores sem fio, mais especificamente algoritmos para processamento e redução de dados. O SensorNet-UFAL é sediado no Laboratório de Computação Científica e Análise Numérica (LaCCAN) que fica localizado nas dependências do Centro de Pesquisas em Matemática Computacional (CPMAT) da Universidade Federal de Alagoas (UFAL). Atualmente conta com o financiamento da FAPEAL (Universal) e do CNPQ (Universal).
 
