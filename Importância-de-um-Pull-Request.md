@@ -1,1 +1,5 @@
 Pull Request é o termo que define colaboração no GitHub, quando você abre uma _pull request_ você propõe mudanças que devem ser revisadas por uma pessoa antes de validar a sua proposta e disponibilizá-la para todos.
+
+Um _pull request_ só é possível se você trabalhar com _branchs_, com isso você pode ver _diffs_, ou diferenças. Assim que você faz o _push_ da tua _branch_ no repositório, uma opção de _pull request_ irá aparecer na página do repositório, se estiveres seguro(a) sobre as mudanças que você fez, então requisite um _merge_ a partir do _pull request_.
+
+Para saber mais sobre _branch_ e _pull request_ leia o guia de [introdução do github](https://guides.github.com/activities/hello-world/), complementado com o livro open source sobre [Git](https://git-scm.com/book/pt-br/v2) capítulo [3](https://git-scm.com/book/pt-br/v1/Ramifica%C3%A7%C3%A3o-Branching-no-Git).
