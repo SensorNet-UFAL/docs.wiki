@@ -1,6 +1,6 @@
 **Guia de Introdução**
 * [Submeter Projeto](submeter-projeto)
-* [Lista dos projetos do grupo]()
+* [Lista dos projetos do grupo](lista-dos-projetos-do-grupo)
 * [Abrir uma issue](abrir-uma-issue)
 * [Importância de um Pull Request](importância-de-um-pull-request)
 
