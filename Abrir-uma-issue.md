@@ -4,4 +4,4 @@ Servem também para distribuir tarefas para os integrantes de projetos permitind
 
 Ao usar _Issues_ todas as pessoas envolvidas são automaticamente notificadas sobre qualquer alteração na _Issue_.
 
-Para abrir uma _Issue_ basta navegar até o repositório do projeto e clicar no link _Issues_, e logo em seguida no botão verde _New Issue_ e, preencher o título bem como a descrição do problema.
+Para abrir uma _Issue_ basta navegar até o repositório do projeto e clicar no link _Issues_, e logo em seguida no botão verde _New Issue_ e, preencher o título bem como a descrição do problema. As pessoas associadas ao projeto serão notificadas, se você quiser que alguém que não esteja associado ao projeto responda a sua _Issue_ você precisará marcá-la na _Issue_.
