@@ -15,3 +15,6 @@ Precisa conter o título oficial do projeto, nesse caso é **Monitoramento Não-
 Você precisa adicionar um README.md, que conterá a descrição legal e os integrantes do projeto, [ver como deve ficar o seu repositório](https://github.com/SensorNet-UFAL/CNPq-CTEnerg).
 
 Para os próximos passos leia [disseminar artigo num projeto](publicar-artigo-num-projeto).
+
+Veja também:
+* [Markdown - Aprenda comandos usados em README.md](https://guides.github.com/features/mastering-markdown/)
