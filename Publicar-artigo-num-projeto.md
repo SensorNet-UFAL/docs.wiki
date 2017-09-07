@@ -1,6 +1,6 @@
 Instruções de como proceder para disseminar um artigo publicado de um projeto existente.
 
-Para cada artigo publicado você precisa criar uma pasta com o pseudónimo do _Journal_, conferência ou qualquer outro local em que o artigo foi publicado.
+Para cada artigo publicado você precisa criar uma pasta no repositório do projeto com o pseudónimo do _Journal_, conferência ou qualquer outro local em que o artigo foi publicado.
 
 Nessa pasta você deve colocar um arquivo **README.md** com o título do seu artigo seguido do _abstract_, palavras chaves, link do _Journal_, conferência ou DOI.
 
