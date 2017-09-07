@@ -10,4 +10,8 @@ Caso tenha dúvidas em alguma das etapas *[abra uma issue](abrir-uma-issue)*.
 Pseudónimo que caracteriza o seu projeto, por exemplo **CNPq - CTEnerg (2013-2016)** é o pseudónimo do projeto com título oficial **Monitoramento Não-Intrusivo de Carga Elétrica e Identificação de Consumidores Individuais**.
 
 ### Descrição do Projeto
-Precisa conter o título oficial do projeto, a descrição legal e os integrantes do projeto.
+Precisa conter o título oficial do projeto, nesse caso é **Monitoramento Não-Intrusivo de Carga Elétrica e Identificação de Consumidores Individuais**.
+
+Você precisa adicionar um README.md, que conterá a descrição legal e os integrantes do projeto, [ver como deve ficar o seu repositório](https://github.com/SensorNet-UFAL/CNPq-CTEnerg).
+
+Para os próximos passos leia [disseminar artigo num projeto](publicar-artigo-num-projeto).
