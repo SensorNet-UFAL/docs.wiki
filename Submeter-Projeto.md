@@ -1,4 +1,4 @@
-Para você submeter um novo projeto você precisa primeiro criar um repositório que deve conter as seguintes informações.
+Para submeter um novo projeto você precisa primeiro criar um repositório que deve conter as seguintes informações.
 * [Título](#título)
 * [Descrição do Projeto](#descrição-do-projeto)
 
