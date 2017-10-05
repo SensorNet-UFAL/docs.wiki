@@ -13,5 +13,8 @@
 * [Configuração do Arduino](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxzZW5zb3JuZXR1ZmFsfGd4OjZhOTNmNGU4NDFmYmVhMmQ)
 * [Configuração do módulo de avaliação de vídeo digital TMS320DM365](https://sites.google.com/site/sensornetufal/TutorialEVMDM365.pdf?attredirects=0)
 
+**Seminários**
+* [Como Realizar uma Revisão Sistemática](http://quindai.github.io/presentations/rsyst)
+
 **Avançado**
 * [Publicar artigo num projeto](publicar-artigo-num-projeto)
