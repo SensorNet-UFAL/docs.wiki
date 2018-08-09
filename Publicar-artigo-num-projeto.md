@@ -6,4 +6,4 @@ Nessa pasta você deve colocar um arquivo **README.md**, em que no seu conteúdo
 
 Colocar o pdf do artigo nessa pasta é considerado opcional, visto que, encorajamos fortemente a leitura no local da publicação, por outro lado, os dados ou qualquer outra informação para _reproducible research_ devem constar nessa pasta (esses dados devem ser colocados após confirmação de que o artigo foi aceite para publicação).
 
-Para qualquer esclarecimentos sobre essas etapas, [abra uma issue](abrir-uma-issue).
+Para quaisquer esclarecimentos sobre essas etapas, [abra uma issue](abrir-uma-issue).
